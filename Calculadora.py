@@ -1,3 +1,4 @@
+import os
 def calcular_intereses(cantidad, intereses, plazo):
     """
     (uso de operadores y funciones)
@@ -12,6 +13,59 @@ def calcular_intereses(cantidad, intereses, plazo):
     intereses_finales = cantidad * tasa * tiempo
     return intereses_finales
 
+def guardar_prestamo(prestamo):
+    """
+    (uso de archivos)
+    recibe:prestamo, lista anidada con los datos
+    guarda la información del préstamo en un archivo de texto
+    devuelve:no devuelve ningun valor en específico, solo guarda datos
+    """
+    os.makedirs("documentos", exist_ok = True)
+    archivo = open("documentos/historial.txt", "a")
+    archivo.write(str(prestamo[0][0])+","+
+                  str(prestamo[0][1])+","+
+                  str(prestamo[0][2])+","+
+                  str(prestamo[1][0])+","+
+                  str(prestamo[1][1])+","+
+                  str(prestamo[1][2])+"\n")
+    archivo.close()
+    
+def historial_prestamo():
+    """
+    (uso de archivos, listas anidadas y ciclos)
+    lee los prestamos guardados en el archivo de texto
+    recupera la información y reconstruye el historial
+    devuelve:una lista con los prestamos registrados anteriormente
+    """
+    historial = []
+    os.makedirs("documentos", exist_ok = True)
+    archivo = open("documentos/historial.txt", "a")
+    archivo.close()
+    
+    archivo = open("documentos/historial.txt", "r")
+    registros = archivo.readlines()
+    archivo.close()
+    
+    for registro in registros:
+        datos = registro.strip().split(",")
+        cantidad = float(datos[0])
+        intereses = float(datos[1])
+        plazo = int(datos[2])
+        intereses_finales = float(datos[3])
+        seguro = float(datos[4])
+        total = float(datos[5])
+        pago_mensual = calcular_pago(total, plazo)
+        pagos_mensuales = crear_pagos(pago_mensual, plazo)
+        prestamo = crear_prestamo(
+            cantidad,
+            intereses,
+            plazo,
+            intereses_finales,
+            seguro,
+            total,
+            pagos_mensuales)
+        historial.append(prestamo)
+    return historial
 
 def calcular_total(cantidad, intereses, seguro):
     """
@@ -129,7 +183,7 @@ print("Bienvenido", nombre)
 print("Calculadora de prestamos")
 
 continuar = "si"
-historial = []
+historial = historial_prestamo()
 
 while continuar == "si":
     cantidad = float(input(
@@ -179,7 +233,7 @@ while continuar == "si":
                                  total,
                                  pagos_mensuales)
 
-        historial.append(prestamo)
+        guardar_prestamo(prestamo)
         
         print()
         print("Cliente: ", nombre)
