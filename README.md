@@ -9,18 +9,31 @@ Sin embargo muchos mexicanos en base a necesidades extremas cometen el error de 
 
 Este programa es un calculador de intereses que tendría que pagar una persona al pedir un préstamo en cualquier institución. El programa corre en terminal con Python 3. Presenta un sistema de operaciones que calcula el total a pagar de una persona dependiendo el tiempo, los intereses, comisiones, seguros. Al final, genera la cantidad total a pagar del usuario.
 ### Instrucciones.
-1.-Descarga el archivo "calculadora.py" y córrelo en la terminal.
 
-2.-Ingresa el monto de el préstamo.
+1.-Instala python en dado caso que no lo tengas instalado.
 
-3.-Ingresa el tiempo a pagar.
+2.-Descarga el archivo "calculadora.py" y córrelo en la terminal.
 
-4.-Ingresa los intereses.
+3.-Ingresa tu nombre completo.
 
-5.-Ingresa si cuenta con un seguro de pago.
+4.-Ingresa el monto de el préstamo.
 
-6.-si cuenta con un seguro de pago ingresa el monto del seguro.
+5.-Ingresa los intereses.
 
-7.-Ingresa la frecuencia de pagos.
+6.-Ingresa el tiempo a pagar.
 
-8.-El programa mostrará el total a pagar.
+7.-Ingresa si cuenta con un seguro de pago.
+
+8.-Si cuenta con un seguro de pago ingresa el monto del seguro.
+
+9.-Ingresa la frecuencia de pagos.
+
+10.-El programa mostrará el total a pagar.
+
+11.-Indica si deseas calcular otro préstamo.
+
+12.-Si deseas calcular otro préstamo repite nuevamente el procedimiento.
+
+13.-Si no deseas calcular otro préstamo el programa mostrará el historial de préstamos registrados.
+
+14.-El programa termina.
