@@ -20,7 +20,7 @@ Este programa es un calculador de intereses que tendría que pagar una persona a
 
 5.-Seleccionar una opción escribiendo un número del 1 al 9 y presionar Enter:
 
-    1.1: Calcular y guardar un nuevo préstamo (ingresando monto, tasa de interés anual, plazo en meses y si incluye seguro).
+    1.1: Calcular y guardar un nuevo préstamo (ingresando todo lo que solicite).
 
     2.1: Simular cuántos meses te ahorras si das abonos extra cada mes.
 
