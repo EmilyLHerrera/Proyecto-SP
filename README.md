@@ -16,24 +16,38 @@ Este programa es un calculador de intereses que tendría que pagar una persona a
 
 3.-Ingresa tu nombre completo.
 
-4.-Ingresa el monto de el préstamo.
+4.-Revisar el menú principal que aparece en pantalla con las 9 opciones disponibles.
 
-5.-Ingresa los intereses.
+5.-Seleccionar una opción escribiendo un número del 1 al 9 y presionar Enter:
 
-6.-Ingresa el tiempo a pagar.
+    1.1: Calcular y guardar un nuevo préstamo (ingresando monto, tasa de interés anual, plazo en meses y si incluye seguro).
 
-7.-Ingresa si cuenta con un seguro de pago.
+    2.1: Simular cuántos meses te ahorras si das abonos extra cada mes.
 
-8.-Si cuenta con un seguro de pago ingresa el monto del seguro.
+    3.1: Comparar dos opciones distintas de préstamo para saber cuál es más barata.
 
-9.-Ingresa la frecuencia de pagos.
+    4.1: Evaluar si puedes pagar una mensualidad según tu sueldo mensual.
 
-10.-El programa mostrará el total a pagar.
+    5.1: Ver el historial completo de todos los préstamos guardados y el resumen total.
 
-11.-Indica si deseas calcular otro préstamo.
+    6.1: Buscar los préstamos registrados de una persona en específico por su nombre.
 
-12.-Si deseas calcular otro préstamo repite nuevamente el procedimiento.
+    7.1: Cambiar el nombre del usuario actual para registrar préstamos de otra persona.
 
-13.-Si no deseas calcular otro préstamo el programa mostrará el historial de préstamos registrados.
+    8.1: Borrar todos los registros guardados en el historial (requiere confirmación).
 
-14.-El programa termina.
+    9.1: Salir y cerrar el programa.
+
+6.-Seguir las instrucciones en pantalla según la opción elegida (ingresar montos, plazos o respuestas de si/no).
+
+7.-Leer los resultados que muestra la calculadora.
+
+8.-Repetir el proceso desde el menú principal tantas veces como necesites hasta elegir la opción 9 para finalizar.
+
+9.-El programa termina.
+
+### Referencias
+
+biblioteca os:
+
+Python Software Foundation. (2026). os — Miscellaneous operating system interfaces (Versión 3.12) [Documentación de biblioteca estándar]. Python Documentation. https://docs.python.org/3/library/os.html
